@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Interativo - One Piece</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>One Piece</h1>
+        <nav>
+            <button id="nav-galeria" class="nav-btn ativo" onclick="Home()">Galeria</button>
+            <button id="nav-cadastro" class="nav-btn" onclick="Register()">Cadastro</button>
+            <button id="toggle-theme" onclick="alternarTema()">Alternar Tema</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Todo o conteúdo é injetado aqui via JS (Home() ou Register()) -->
+        <div id="root"></div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por <strong>Ulisses "Kakarato" Guimarães</strong></p>
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/ulisses-guimaraes-/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+            <span>|</span>
+            <a href="https://github.com/uliguimaraes/" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+        </div>
+        <p class="copyright">Dashboard One Piece &copy; 2026</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
